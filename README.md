@@ -52,6 +52,12 @@ npm run dev
 
 Open `http://localhost:5173`.
 
+## GitHub Pages (frontend only)
+
+Live UI: https://faizanadeem06.github.io/meta-social-integration/
+
+GitHub Pages hosts the React frontend only. The Django API, webhooks, RAG, and voice WebSocket still need a local or hosted backend (`VITE_API_URL`).
+
 ## Environment
 
 See [backend/.env.example](backend/.env.example). Important Assignment 3 keys:
